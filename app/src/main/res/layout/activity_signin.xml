@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/bg"
+    tools:context=".Signin">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Sokogarden"
+        android:textSize="30sp"
+        android:background="@drawable/shape"
+        android:textColor="@color/white"
+        android:textAlignment="center"
+        android:layout_marginBottom="10dp"
+        android:fontFamily="cursive"/>
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="350dp"
+        android:layout_margin="15dp"
+        app:cardCornerRadius="30dp"
+        app:cardElevation="30dp"
+        app:cardBackgroundColor="#00000000"
+        >
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="20dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Signin"
+                android:textSize="25sp"
+                android:textColor="@color/white"
+                android:textAlignment="center"
+                android:fontFamily="cursive"
+                android:textStyle="bold"
+                android:layout_margin="10dp"/>
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter email"
+            android:layout_margin="10dp"
+            android:background="@drawable/edittext_shape"
+            android:textColorHint="@color/white"
+            android:textSize="23sp"
+            android:id="@+id/email"
+            android:inputType="textEmailAddress"/>
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter password"
+            android:textSize="23sp"
+            android:layout_margin="10dp"
+            android:background="@drawable/edittext_shape"
+            android:textColorHint="@color/white"
+            android:id="@+id/password"
+            android:inputType="textPassword"
+            />
+
+            <Button
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Signin"
+                android:layout_margin="15dp"
+                android:id="@+id/signin"
+                android:backgroundTint="#80D51D"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="I don't have an account? Signup"
+                android:textSize="20sp"
+                android:textColor="#123"
+                android:textAlignment="center"
+                android:id="@+id/signuptext"/>
+
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+</LinearLayout>

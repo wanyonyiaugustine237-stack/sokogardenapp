@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="5dp"
+    android:elevation="8dp"
+    android:layout_gravity="center"
+    app:cardCornerRadius="20dp"
+    tools:context=".PaymentActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/edittext_shape"
+        android:orientation="vertical">
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Lipa na mpesa"
+            android:textAlignment="center"
+            android:textSize="23sp"
+            android:textColor="#46BD1B"
+            android:textStyle="bold"
+            android:fontFamily="cursive"/>
+        <ImageView
+            android:layout_width="200dp"
+            android:layout_height="200dp"
+            android:layout_marginTop="8dp"
+            android:layout_gravity="center"
+            android:id="@+id/image"
+            android:src="@drawable/ic_launcher_background"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Product name"
+            android:textSize="23sp"
+            android:textColor="@color/black"
+            android:layout_margin="10dp"
+            android:id="@+id/product_name"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="product description"
+            android:textSize="19sp"
+            android:layout_margin="10dp"
+            android:id="@+id/product_description"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="product cost"
+            android:id="@+id/product_cost"
+            android:textSize="24sp"
+            android:textColor="#DFAF1E"
+            android:layout_margin="10dp"
+            android:textStyle="bold"/>
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="+254xxxxxxxxx"
+            android:layout_margin="10dp"
+            android:textSize="23sp"
+            android:id="@+id/phone"
+            android:background="@drawable/edittext_shape"/>
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Purchase now"
+            android:textSize="22sp"
+            android:layout_margin="10dp"
+            android:backgroundTint="#4CF554"
+            android:id="@+id/purchase"/>
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>
